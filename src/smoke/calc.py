@@ -1,4 +1,4 @@
-"""Küçük hesap modülü (smoke repo)."""
+"""Küçük hesap modülü (smoke repo; onay testi)."""
 
 
 def add(a: int, b: int) -> int:
