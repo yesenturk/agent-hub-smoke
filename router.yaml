@@ -1,0 +1,11 @@
+# Proje router.yaml: ortak varsayılana yalnızca ekleme yapar.
+# $AGENT_PROJECT_ROOT: orchestrator'ın verdiği ana checkout yolu (yerel yol depoya yazılmaz).
+smoke_repo: true
+github_repo: yesenturk/agent-hub-smoke
+check_commands:
+  build: "$AGENT_PROJECT_ROOT/.venv/bin/python -m compileall -q src"
+  lint: "$AGENT_PROJECT_ROOT/.venv/bin/ruff check src tests"
+  typecheck: null
+  unit_tests: "$AGENT_PROJECT_ROOT/.venv/bin/python -m pytest -q -p no:cacheprovider"
+  regression_tests: null
+format_commands: ["$AGENT_PROJECT_ROOT/.venv/bin/ruff format src tests"]

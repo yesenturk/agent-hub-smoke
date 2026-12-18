@@ -1,0 +1,9 @@
+state/
+handoff/
+.worktrees/
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+.mcp.json
